@@ -241,4 +241,10 @@ hrefTargetBlank = true
   url = "https://huideng-calendar-trial.pages.dev/calendar-reminders/"
   weight = 5.2
 
+ [[menu.main]]
+  identifier = "zoom"
+  name = "Zoom"
+  title = "#Zoom"
+  url = "/tags/zoom/"
+  weight = 9
   
