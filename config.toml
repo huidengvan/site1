@@ -185,13 +185,6 @@ hrefTargetBlank = true
   url = "/posts/"
   weight = 3.1
 
-  [[menu.main]]
-  identifier = "archive"
-  name = "存档"
-  title = "共修存档"
-  url = "/archive/"
-  weight = 9.1
-
 [[menu.main]]
   identifier = "zoom1"
   name = "Zoom1"
