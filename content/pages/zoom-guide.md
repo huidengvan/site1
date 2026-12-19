@@ -4,9 +4,6 @@ date: "2025-09-04 00:24:00+08:00"
 type: page
 categories:
   - 慧灯禅修班
-tags:
-  - zoom
-menu: ["main"]
 ---
 
 ## Zoom客户端下载
