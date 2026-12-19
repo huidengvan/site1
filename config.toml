@@ -187,7 +187,7 @@ hrefTargetBlank = true
 
   [[menu.main]]
   identifier = "archive"
-  name = "共修存档"
+  name = "存档"
   title = "共修存档"
   url = "/archive/"
   weight = 9.1
@@ -229,8 +229,8 @@ hrefTargetBlank = true
 
  [[menu.main]]
   identifier = "box"
-  name = "禅修班·网盘"
-  title = "网盘"
+  name = "网盘"
+  title = "禅修班·网盘"
   url = "https://box.hdcxb.net/"
   weight = 5.1
   
@@ -243,7 +243,7 @@ hrefTargetBlank = true
 
  [[menu.main]]
   identifier = "zoom"
-  name = "Zoom"
+  name = "#Zoom"
   title = "#Zoom"
   url = "/tags/zoom/"
   weight = 9
