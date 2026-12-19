@@ -6,8 +6,6 @@ categories:
   - 慧灯禅修班
 tags:
   - zoom
-menu:
-  - main
 ---
 
 ## Zoom客户端下载
