@@ -6,7 +6,6 @@ categories:
   - 慧灯净土班
 tags:
   - 慧灯净土班
-menu: ["main"]
 ---
 ![](/f/up/maxresdefault.jpg)
 

@@ -5,8 +5,6 @@ categories:
   - 慧灯禅修班
 tags:
   - 慧灯助念团
-menu:
-  - main
 ---
 
 ## 学习资料

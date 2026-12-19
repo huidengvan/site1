@@ -6,7 +6,6 @@ categories:
   - 慧灯禅修班
 tags:
   - 慧灯禅修班
-menu: ["main"]
 ---
 
 - [慧灯禅修课教材1](https://s3.ap-northeast-1.wasabisys.com/hdcx/hdv/docs/pdf/慧灯禅修课教材一.pdf)

@@ -1,5 +1,5 @@
 ---
-title: 禅修班报名
+title: 报名
 date: "2024-07-06 00:24:00+08:00"
 type: page
 categories:
@@ -8,6 +8,8 @@ tags:
   - 慧灯禅修班
 menu: ["main"]
 ---
+
+# 禅修班报名
 
 ## 我们的佛法老师--[**堪钦慈诚罗珠仁波切**](http://weibo.com/cichengluozhu?from=myfollow_all)
 
