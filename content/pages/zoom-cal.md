@@ -2,8 +2,6 @@
 title: Zoom Calendar
 date: '2020-07-20 01:23:00-08:00'
 type: page
-tags:
-  - zoom
 events:
   - title: 2015共修
     start: "2025-08-11 04:45:00"
