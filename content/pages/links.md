@@ -10,7 +10,8 @@ menu: ["main"]
 - [禅修班教材](/pages/cxbjc/)
 - [佛法融入生活](/pages/ffrrsh/)
 
-- [法会仪轨](/pages/fhyg)
+- [课诵集](/pages/kesong/)
+- [法会仪轨](/pages/fhyg/)
 
 - [净土班报名](/pages/jtbbm/)
 - [如何面对死亡](/pages/death-prep/)
